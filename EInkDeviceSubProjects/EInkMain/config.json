@@ -1,0 +1,32 @@
+{
+	"WiFiData": {
+		"NetworksToTry": [
+			{
+				"Login": "ASUS_GAMER_ROUTER",
+				"Password": "YourStrongPasswordHere"
+			},
+			{
+				"Login": "TP-LINK_ROUTER",
+				"Password": "YourStrongPasswordHere"	
+			}
+		]
+	},
+	"NewsData": {
+		"Services": [
+			{
+				"Name": "NewsAPIOrg",
+				"Address": "https://newsapi.org/v2/top-headlines?country=us&pageSize=5",
+				"APIKey": "YourApiKeyHere",
+				"UpdateCooldownSeconds": 1800
+			}
+		]
+	},
+	"UI": {
+		"RotateSeconds": 30,
+		"BackgroundColor": "white"
+	},
+	"Runtime": {
+	  "DebugLogs": true,
+	  "DeviceMode": "Default"
+	}
+}
